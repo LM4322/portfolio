@@ -10,11 +10,11 @@
 
 *Celles que tu reconnais, pas celles que tu devrais avoir. La référence suffit, par ex. TELEDE-3, avec trois mots d'intitulé.*
 
-1. 
-2. 
-3. 
-4. 
-5. 
+1. EXCUCARTGEOM-1
+2. GEOMORII-1
+3. ECOLVEGE-2
+4. Assistanat MQI-MQIII
+5. Monitrice J+S alpinisme 
 
 ---
 
@@ -24,10 +24,10 @@
 
 | Compétence (réf. + intitulé) | La preuve (quoi, quand, sous quelle forme) | Ce que j'ai décidé (un choix, et pourquoi) | Écrit, audio, images, etc. (où la retrouver, ou perdue) | 
 |---|---|---|---|
-| Compétence 1 |  |  |  |
+| Compétence  | Camp de terrain - Saas-Grund | Observation géomorphologique |  Rapport de terrain|
 | Compétence 2  |  |  |  |
 |  Compétence 3 |  |  |  |
-|  Compétence 4 (hors cursus) |  |  |  |
+|  Compétence 4 (hors cursus) | Monitrice J+S | Certificat | Gestion de groupe | Écrit
 ---
 
 *Arbre des connaissances, état au 21 octobre 2026 · [gse-sondage.unil.ch/quiz-rentree-fgse/arbre/](https://gse-sondage.unil.ch/quiz-rentree-fgse/arbre/)*
