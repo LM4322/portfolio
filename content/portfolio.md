@@ -13,6 +13,8 @@ Sciences de l'environnement, orientation : Processus de la surface terrestre
 
 ## 2. Trois de ces cinq, avec leur preuve
 
+
+| Compétence (réf. + intitulé) | La preuve (quoi, quand, sous quelle forme) | Ce que j'ai décidé (un choix, et pourquoi) | Écrit, audio, images, etc. (où la retrouver, ou perdue) | 
 |---|---|---|---|
 | EXCUCARTGEOM-1  | Camp de terrain - Saas-Grund | Observation géomorphologique et analyse terrain| Rapport de terrain|
 | GEOMORII-1  |  Cours| Compréhension processus de montagne | Examen oral | 
